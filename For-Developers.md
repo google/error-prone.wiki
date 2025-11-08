@@ -3,7 +3,7 @@
 We use the Maven build system. We are using version 3. 
 [Download Maven](http://maven.apache.org/download.html)
 
-Error Prone requires JDK 17 or higher to build.  Additionally, you must have certain JDK versions configured in your `~/.m2/toolchains.xml` to successfully build Error Prone and run tests.  At a minimum, it should have `toolchain` entries for JDK 17, JDK 25 ea (available from [here](https://jdk.java.net/25/)), and whatever JDK version you use to run Maven.  Here is an example `toolchains.xml` file you can edit and use, which works if you are running Maven on JDK 21:
+Error Prone requires JDK 21 or higher to build.  Additionally, you must have certain JDK versions configured in your `~/.m2/toolchains.xml` to successfully build Error Prone and run tests.  At a minimum, it should have `toolchain` entries for JDK 21 and JDK 25, and whatever JDK version you use to run Maven.  Here is an example `toolchains.xml` file you can edit and use, which works if you are running Maven on JDK 21:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -26,15 +26,6 @@ Error Prone requires JDK 17 or higher to build.  Additionally, you must have cer
         </provides>
         <configuration>
             <jdkHome>/path/to/jdk25</jdkHome>
-        </configuration>
-    </toolchain>
-    <toolchain>
-        <type>jdk</type>
-        <provides>
-            <version>17</version>
-        </provides>
-        <configuration>
-            <jdkHome>/path/to/jdk17</jdkHome>
         </configuration>
     </toolchain>
 </toolchains>
